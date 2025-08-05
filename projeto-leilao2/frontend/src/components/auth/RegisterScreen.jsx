@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { User, Mail, Lock, Phone } from 'lucide-react';
 
+import LoginScreen from './components/auth/LoginScreen';
+
 const RegisterScreen = ({ onNavigate }) => {
   const [registerData, setRegisterData] = useState({ 
     name: '', 

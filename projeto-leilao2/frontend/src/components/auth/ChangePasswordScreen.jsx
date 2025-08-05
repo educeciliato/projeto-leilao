@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { Mail, Lock, Eye, EyeOff, Check, X, ArrowLeft, Key } from 'lucide-react';
+import LoginScreen from './components/auth/LoginScreen';
+import RegisterScreen from './components/auth/RegisterScreen';
 
 const ChangePasswordScreen = ({ onNavigate }) => {
   const [showPassword, setShowPassword] = useState(false);

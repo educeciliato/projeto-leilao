@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import { Mail, ArrowLeft } from 'lucide-react';
 
+import LoginScreen from './components/auth/LoginScreen';
+import RegisterScreen from './components/auth/RegisterScreen';
+
 const RecoverScreen = ({ onNavigate }) => {
   const [recoverData, setRecoverData] = useState({ email: '' });
 
